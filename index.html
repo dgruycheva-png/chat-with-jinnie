@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌙비밀 방🌙</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Person selector: this contains buttons for user to select whether to chat as Rara or Jinnie -->
+    <div class="person-selector">
+      <button class="button person-selector-button active-person" id="rara-selector">Rara</button>
+      <button class="button person-selector-button" id="jinnie-selector">Jinnie</button>
+    </div>
+    <div class="chat-container">
+      <h2 class="chat-header">Rara yapping...</h2>
+
+      <div class="chat-messages">
+        <div class="message blue-bg">
+          <div class="message-sender">Rara</div>
+          <div class="message-text">Hey Jinnie, what's up?</div>
+          <div class="message-timestamp">10:30 AM</div>
+        </div>
+        <div class="message gray-bg">
+          <div class="message-sender">Jinnie</div>
+          <div class="message-text">Not much, just living the dream. How about you?</div>
+          <div class="message-timestamp">10:35 AM</div>
+        </div>
+      </div>
+  
+      <!-- 🆕 Reply preview section -->
+    <div class="reply-preview" style="display: none;">
+        Replying to: <span class="reply-text"></span>
+        <button class="cancel-reply">✕</button>
+    </div>
+
+      <form class="chat-input-form">
+        <input type="text" class="chat-input" required placeholder="Yap here, Rara..." />
+        <button type="submit" class="button send-button">Send</button>
+      </form>
+      <button class="button clear-chat-button">Clear Chat</button>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
